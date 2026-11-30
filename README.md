@@ -3,7 +3,8 @@
 AI（Claude）にふつうの日本語でお願いして、仕事で使う小さなツールを作り、直し、GitHub で公開し、公開したあとも更新していくまでの手順を、初心者向けにまとめた手順書です。
 
 - **見るだけなら**：https://yamamotowt08.github.io/ai-tool-guide/ から PDF を開けます。
-- **Word で使うなら**：[AIの使い方_初心者向け手順書.docx](AIの使い方_初心者向け手順書.docx) を開き、右上の「…」から「ダウンロード」を押します。
+- **Word で使うなら**：https://github.com/yamamotowt08/ai-tool-guide/releases/latest/download/ai-tool-guide.docx （押すと最新版の Word がダウンロードされます）。
+  ※ 上の一覧の .docx を押すと、GitHub では Word の中身を表示できずエラーの画面になることがあります。
 - **最新版はいつもここ**：https://github.com/yamamotowt08/ai-tool-guide/releases/latest
 
 ## 中身
@@ -14,7 +15,7 @@ AI（Claude）にふつうの日本語でお願いして、仕事で使う小さ
 4. ① 作る：最初のお願いの書き方
 5. ② 確かめる：できたものを使ってみる
 6. ③ 直す・改良する
-7. ④ 公開する（GitHub へアップ）／いま公開しているツールの一覧
+7. ④ 公開する（GitHub へアップ）／いま公開しているツールの一覧／公開ページのどこにデータがあるか（写真）
 8. ⑤ 公開したあとの手順（確かめる・知らせる・集める・更新する・戻す）
 9. よくある困りごと Q&A
 10. お願いの文例集（コピーして使えます）
