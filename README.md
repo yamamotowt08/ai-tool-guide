@@ -6,7 +6,7 @@ AI（Claude）にふつうの日本語でお願いして、仕事で使う小さ
 - **Word で使うなら**：https://github.com/yamamotowt08/ai-tool-guide/releases/latest/download/ai-tool-guide.docx （押すと最新版の Word がダウンロードされます）。
   ※ 上の一覧の .docx を押すと、GitHub では Word の中身を表示できずエラーの画面になることがあります。
 - **最新版はいつもここ**：https://github.com/yamamotowt08/ai-tool-guide/releases/latest
-- **公開しているツール全体（全体の公開先）**：https://github.com/yamamotowt08?tab=repositories
+- **公開しているツール全体（入口ページ）**：https://yamamotowt08.github.io/
 
 ## 中身
 
